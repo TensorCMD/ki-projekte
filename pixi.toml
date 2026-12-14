@@ -1,0 +1,12 @@
+[workspace]
+channels = ["https://conda.modular.com/max-nightly", "conda-forge"]
+name = "mojo-projekte"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+mojo = ">=1.2.0.dev2026100406,<2"
+python = ">=3.14.7,<3.15"
+time = ">=1.10,<2"

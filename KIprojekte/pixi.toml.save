@@ -1,0 +1,15 @@
+pixi add --pypi torch torchvision
+pixi add --pypi torch torchvision
+✔ Added torch >=2.15.0, <3
+✔ Added torchvision >=0.29.2, <0.30
+Added these as pypi-dependencies.
+[workspace]
+channels = ["conda-forge"]
+name = "KIprojekte"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.14.*"
